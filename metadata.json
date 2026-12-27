@@ -1,0 +1,6 @@
+{
+  "name": "Sona",
+  "description": "Ambient voice interface with a reactive 3D Three.js shader orb streaming real-time audio with the Gemini Live API.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
